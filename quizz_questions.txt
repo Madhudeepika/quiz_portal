@@ -1,0 +1,244 @@
+Topic: AWS
+
+Question 1. What does AWS stand for?
+
+
+Options
+A. Amazon Web Service
+B. Amazon Web Services
+C. Advanced Web Services
+D. Application Web Services
+
+✅ Answer: B. Amazon Web Services
+
+Explanation: AWS is Amazon's cloud computing platform that provides services such as computing, storage, networking, databases, and AI.
+
+Question 2. Which AWS service is used for virtual servers?
+
+Options
+A. S3
+B. Lambda
+C. EC2
+D. RDS
+
+✅ Answer: C. EC2
+
+Explanation: Amazon EC2 provides resizable virtual machines (instances) in the cloud.
+
+Question 3. Which AWS service is primarily used for object storage?
+
+Options
+A. EBS
+B. S3
+C. EFS
+D. Glacier
+
+✅ Answer: B. S3
+
+Explanation: Amazon S3 stores objects such as images, videos, backups, and documents.
+
+Question 4. Which AWS service is a relational database service?
+
+Options
+A. DynamoDB
+B. Redshift
+C. RDS
+D. ElastiCache
+
+✅ Answer: C. RDS
+
+Explanation: Amazon RDS manages relational databases like MySQL, PostgreSQL, and SQL Server.
+
+Question 5. Which AWS service allows serverless execution of code?
+
+Options
+A. EC2
+B. Lambda
+C. ECS
+D. S3
+
+✅ Answer: B. Lambda
+
+Explanation: AWS Lambda lets you run code without managing servers.
+
+Question 6. Which AWS service is used for DNS management?
+
+Options
+A. Route 53
+B. CloudFront
+C. VPC
+D. ELB
+
+✅ Answer: A. Route 53
+
+Explanation: Amazon Route 53 provides domain registration and DNS routing.
+
+Question 7. What is the default tenancy of an EC2 instance?
+
+Options
+A. Dedicated Host
+B. Dedicated Instance
+C. Shared Hardware
+D. Reserved
+
+✅ Answer: C. Shared Hardware
+
+Explanation: By default, EC2 instances run on shared hardware managed by AWS.
+
+Question 8. Which service provides scalable file storage?
+
+Options
+A. EBS
+B. EFS
+C. S3
+D. Glacier
+
+✅ Answer: B. EFS
+
+Explanation: Amazon EFS provides shared file storage for multiple EC2 instances.
+
+Question 9. Which AWS service is used for long-term archival storage?
+
+Options
+A. S3 Standard
+B. EBS
+C. Glacier
+D. EFS
+
+✅ Answer: C. Glacier
+
+Explanation: Amazon S3 Glacier is designed for low-cost long-term storage.
+
+Question 10. Which AWS service helps monitor resources?
+
+Options
+A. CloudTrail
+B. CloudWatch
+C. IAM
+D. VPC
+
+✅ Answer: B. CloudWatch
+
+Explanation: Amazon CloudWatch collects metrics, logs, and events.
+
+
+
+Topic : Cloud Computing
+
+QUESTION:
+What does SaaS stand for?
+
+OPTIONS:
+A) Software as a Service
+B) Storage as a Service
+C) Security as a Service
+D) Server as a Service
+
+ANSWER:
+A) Software as a Service
+
+EXPLANATION:
+SaaS allows users to access software applications through the internet without installation.
+
+
+
+QUESTION:
+Which of the following is an example of SaaS?
+
+OPTIONS:
+A) Amazon EC2
+B) Google Docs
+C) AWS VPC
+D) Azure Virtual Machine
+
+ANSWER:
+B) Google Docs
+
+EXPLANATION:
+Google Docs is a web-based application delivered through the SaaS model.
+
+
+
+QUESTION:
+What does PaaS stand for?
+
+OPTIONS:
+A) Platform as a Service
+B) Program as a Service
+C) Process as a Service
+D) Protocol as a Service
+
+ANSWER:
+A) Platform as a Service
+
+EXPLANATION:
+PaaS provides a platform for developing, testing, and deploying applications.
+
+
+
+QUESTION:
+Which cloud model is accessible to the general public?
+
+OPTIONS:
+A) Private Cloud
+B) Public Cloud
+C) Hybrid Cloud
+D) Community Cloud
+
+ANSWER:
+B) Public Cloud
+
+EXPLANATION:
+Public cloud services are available to anyone over the internet.
+
+
+
+QUESTION:
+Which deployment model combines public and private clouds?
+
+OPTIONS:
+A) Community Cloud
+B) Public Cloud
+C) Hybrid Cloud
+D) Distributed Cloud
+
+ANSWER:
+C) Hybrid Cloud
+
+EXPLANATION:
+Hybrid cloud combines public and private cloud environments for greater flexibility.
+
+
+
+QUESTION:
+Which characteristic allows cloud resources to scale up or down automatically?
+
+OPTIONS:
+A) Elasticity
+B) Security
+C) Virtualization
+D) Portability
+
+ANSWER:
+A) Elasticity
+
+EXPLANATION:
+Elasticity enables resources to be adjusted dynamically according to demand.
+
+
+
+QUESTION:
+What is virtualization?
+
+OPTIONS:
+A) Creating multiple virtual resources from a physical resource
+B) Encrypting data
+C) Backing up files
+D) Compressing storage
+
+ANSWER:
+A) Creating multiple virtual resources from a physical resource
+
+EXPLANATION:
+Virtualization allows multiple virtual machines to run on a single physical machine.
+

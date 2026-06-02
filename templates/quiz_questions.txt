@@ -1,0 +1,3206 @@
+Topic: AWS
+
+Easy Level
+1. What does AWS stand for?
+
+A. Amazon Web Service
+B. Amazon Web Services
+C. Advanced Web Services
+D. Application Web Services
+
+✅ Answer: B. Amazon Web Services
+
+Explanation: AWS is Amazon's cloud computing platform that provides services such as computing, storage, networking, databases, and AI.
+
+2. Which AWS service is used for virtual servers?
+
+A. S3
+B. Lambda
+C. EC2
+D. RDS
+
+✅ Answer: C. EC2
+
+Explanation: Amazon EC2 provides resizable virtual machines (instances) in the cloud.
+
+3. Which AWS service is primarily used for object storage?
+
+A. EBS
+B. S3
+C. EFS
+D. Glacier
+
+✅ Answer: B. S3
+
+Explanation: Amazon S3 stores objects such as images, videos, backups, and documents.
+
+4. Which AWS service is a relational database service?
+
+A. DynamoDB
+B. Redshift
+C. RDS
+D. ElastiCache
+
+✅ Answer: C. RDS
+
+Explanation: Amazon RDS manages relational databases like MySQL, PostgreSQL, and SQL Server.
+
+5. Which AWS service allows serverless execution of code?
+
+A. EC2
+B. Lambda
+C. ECS
+D. S3
+
+✅ Answer: B. Lambda
+
+Explanation: AWS Lambda lets you run code without managing servers.
+
+6. Which AWS service is used for DNS management?
+
+A. Route 53
+B. CloudFront
+C. VPC
+D. ELB
+
+✅ Answer: A. Route 53
+
+Explanation: Amazon Route 53 provides domain registration and DNS routing.
+
+7. What is the default tenancy of an EC2 instance?
+
+A. Dedicated Host
+B. Dedicated Instance
+C. Shared Hardware
+D. Reserved
+
+✅ Answer: C. Shared Hardware
+
+Explanation: By default, EC2 instances run on shared hardware managed by AWS.
+
+8. Which service provides scalable file storage?
+
+A. EBS
+B. EFS
+C. S3
+D. Glacier
+
+✅ Answer: B. EFS
+
+Explanation: Amazon EFS provides shared file storage for multiple EC2 instances.
+
+9. Which AWS service is used for long-term archival storage?
+
+A. S3 Standard
+B. EBS
+C. Glacier
+D. EFS
+
+✅ Answer: C. Glacier
+
+Explanation: Amazon S3 Glacier is designed for low-cost long-term storage.
+
+10. Which AWS service helps monitor resources?
+
+A. CloudTrail
+B. CloudWatch
+C. IAM
+D. VPC
+
+✅ Answer: B. CloudWatch
+
+Explanation: Amazon CloudWatch collects metrics, logs, and events.
+
+Moderate Level
+11. What is an Availability Zone (AZ)?
+
+A. Physical data center
+B. Collection of regions
+C. Isolated location within a region
+D. Virtual network
+
+✅ Answer: C
+
+Explanation: An Availability Zone is an isolated data center or group of data centers within a region.
+
+12. Which service manages user permissions?
+
+A. IAM
+B. EC2
+C. RDS
+D. S3
+
+✅ Answer: A
+
+Explanation: AWS Identity and Access Management controls authentication and authorization.
+
+13. What is the main purpose of a Security Group?
+
+A. DNS Management
+B. Firewall for instances
+C. Load Balancing
+D. Storage Encryption
+
+✅ Answer: B
+
+Explanation: Security Groups act as virtual firewalls for EC2 instances.
+
+14. Which service distributes traffic across multiple servers?
+
+A. S3
+B. Route 53
+C. ELB
+D. IAM
+
+✅ Answer: C
+
+Explanation: Elastic Load Balancing distributes incoming traffic among targets.
+
+15. Which AWS service stores NoSQL data?
+
+A. RDS
+B. Aurora
+C. DynamoDB
+D. Redshift
+
+✅ Answer: C
+
+Explanation: Amazon DynamoDB is a fully managed NoSQL database.
+
+16. Which service helps track API calls?
+
+A. CloudTrail
+B. CloudWatch
+C. Config
+D. SNS
+
+✅ Answer: A
+
+Explanation: AWS CloudTrail records AWS account activity and API calls.
+
+17. What is Auto Scaling used for?
+
+A. Database Backup
+B. Automatic resource adjustment
+C. DNS Management
+D. Monitoring
+
+✅ Answer: B
+
+Explanation: Auto Scaling increases or decreases resources based on demand.
+
+18. What is a VPC?
+
+A. Storage Service
+B. Virtual Private Cloud
+C. Database Service
+D. Monitoring Tool
+
+✅ Answer: B
+
+Explanation: Amazon VPC allows you to create an isolated virtual network.
+
+19. Which service is used for notifications?
+
+A. SNS
+B. SQS
+C. Lambda
+D. EFS
+
+✅ Answer: A
+
+Explanation: Amazon SNS sends notifications through email, SMS, and other endpoints.
+
+20. Which service is commonly used for message queues?
+
+A. SNS
+B. SQS
+C. CloudWatch
+D. IAM
+
+✅ Answer: B
+
+Explanation: Amazon SQS decouples distributed applications.
+
+Intermediate Level
+21. What is the difference between Security Groups and NACLs?
+
+A. Both work identically
+B. SG is stateless, NACL is stateful
+C. SG is stateful, NACL is stateless
+D. Neither filters traffic
+
+✅ Answer: C
+
+Explanation: Security Groups remember traffic state; NACLs evaluate each packet independently.
+
+22. Which EC2 purchasing option offers the highest discount?
+
+A. On-Demand
+B. Spot Instances
+C. Dedicated Host
+D. Savings Plan
+
+✅ Answer: B
+
+Explanation: Spot Instances use unused AWS capacity and can provide discounts up to 90%.
+
+23. What is AWS Lambda's execution model?
+
+A. Container Only
+B. Event Driven
+C. Manual Execution
+D. Dedicated Server
+
+✅ Answer: B
+
+Explanation: Lambda functions execute automatically in response to events.
+
+24. Which storage type persists independently of an EC2 instance?
+
+A. Instance Store
+B. Memory
+C. EBS
+D. Cache
+
+✅ Answer: C
+
+Explanation: Amazon EBS volumes remain after instance stop/start operations.
+
+25. What is the purpose of CloudFormation?
+
+A. Monitoring
+B. Infrastructure as Code
+C. Database Service
+D. DNS Service
+
+✅ Answer: B
+
+Explanation: AWS CloudFormation automates infrastructure deployment using templates.
+
+26. Which service accelerates content delivery globally?
+
+A. Route 53
+B. CloudFront
+C. VPC
+D. IAM
+
+✅ Answer: B
+
+Explanation: Amazon CloudFront caches content closer to users.
+
+27. What is Multi-AZ deployment in RDS?
+
+A. Read-only replica
+B. Backup region
+C. High availability deployment
+D. Database sharding
+
+✅ Answer: C
+
+Explanation: Multi-AZ automatically maintains a standby database in another Availability Zone.
+
+28. Which service helps discover security vulnerabilities?
+
+A. Inspector
+B. IAM
+C. Route 53
+D. SQS
+
+✅ Answer: A
+
+Explanation: Amazon Inspector scans workloads for vulnerabilities.
+
+29. What is the purpose of AWS Organizations?
+
+A. Database Management
+B. Multi-account management
+C. Logging
+D. Monitoring
+
+✅ Answer: B
+
+Explanation: AWS Organizations helps centrally manage multiple AWS accounts.
+
+30. Which service provides a managed Kubernetes platform?
+
+A. ECS
+B. EKS
+C. Lambda
+D. EC2
+
+✅ Answer: B
+
+Explanation: Amazon EKS runs Kubernetes clusters without managing the control plane.
+
+31. Which AWS service provides temporary security credentials?
+
+A. IAM Users
+B. IAM Groups
+C. AWS STS
+D. Route 53
+
+✅ Answer: C. AWS STS
+
+Explanation: AWS Security Token Service provides temporary, limited-privilege credentials for AWS resources.
+
+32. What is the primary purpose of an Internet Gateway?
+
+A. Store data
+B. Connect VPC to the internet
+C. Load balance traffic
+D. Monitor resources
+
+✅ Answer: B
+
+Explanation: An Internet Gateway enables communication between resources in a VPC and the internet.
+
+33. Which service allows private communication between VPCs?
+
+A. Route 53
+B. VPC Peering
+C. CloudFront
+D. IAM
+
+✅ Answer: B
+
+Explanation: VPC Peering allows traffic routing between two VPCs using private IP addresses.
+
+34. Which storage class is the cheapest for long-term archiving?
+
+A. S3 Standard
+B. S3 Intelligent-Tiering
+C. S3 Glacier Deep Archive
+D. S3 Standard-IA
+
+✅ Answer: C
+
+Explanation: Amazon S3 Glacier Deep Archive is designed for data rarely accessed.
+
+35. What does "Infrastructure as Code" mean?
+
+A. Writing application code
+B. Managing infrastructure through scripts/templates
+C. Storing code in Git
+D. Monitoring servers
+
+✅ Answer: B
+
+Explanation: Infrastructure resources are provisioned and managed using code instead of manual configuration.
+
+36. Which AWS service can trigger Lambda functions?
+
+A. S3
+B. DynamoDB
+C. SNS
+D. All of the above
+
+✅ Answer: D
+
+Explanation: Many AWS services can generate events that trigger Lambda execution.
+
+37. Which service helps optimize AWS costs?
+
+A. Trusted Advisor
+B. Route 53
+C. IAM
+D. EFS
+
+✅ Answer: A
+
+Explanation: AWS Trusted Advisor provides cost, security, and performance recommendations.
+
+38. Which service is commonly used for ETL workloads?
+
+A. Glue
+B. SQS
+C. SNS
+D. VPC
+
+✅ Answer: A
+
+Explanation: AWS Glue extracts, transforms, and loads data.
+
+39. What is the maximum responsibility of AWS under the Shared Responsibility Model?
+
+A. Security IN the cloud
+B. Security OF the cloud
+C. User data security
+D. Application security
+
+✅ Answer: B
+
+Explanation: AWS secures infrastructure, hardware, networking, and facilities.
+
+40. Which service is used for centralized account governance?
+
+A. Organizations
+B. EC2
+C. S3
+D. Lambda
+
+✅ Answer: A
+
+Explanation: AWS Organizations allows policy-based governance across multiple AWS accounts.
+
+Scenario-Based Questions
+41. A company wants automatic scaling based on CPU utilization. Which AWS feature should be used?
+
+A. CloudFormation
+B. Auto Scaling
+C. Route 53
+D. IAM
+
+✅ Answer: B
+
+Explanation: Auto Scaling automatically adjusts instance count based on metrics such as CPU usage.
+
+42. You need a highly available relational database. Which option is best?
+
+A. Single-AZ RDS
+B. EC2 + MySQL
+C. Multi-AZ RDS
+D. DynamoDB
+
+✅ Answer: C
+
+Explanation: Multi-AZ RDS provides automatic failover and improved availability.
+
+43. Which service can cache content near users worldwide?
+
+A. CloudWatch
+B. CloudFront
+C. VPC
+D. IAM
+
+✅ Answer: B
+
+Explanation: CloudFront reduces latency by serving content from edge locations.
+
+44. An application needs a fully managed NoSQL database with single-digit millisecond latency. Which service is suitable?
+
+A. Aurora
+B. RDS
+C. DynamoDB
+D. Redshift
+
+✅ Answer: C
+
+Explanation: DynamoDB provides low-latency access at any scale.
+
+45. Which service helps manage encryption keys?
+
+A. KMS
+B. IAM
+C. CloudTrail
+D. Route 53
+
+✅ Answer: A
+
+Explanation: AWS Key Management Service creates and manages encryption keys.
+
+46. Which service allows running containers without managing servers?
+
+A. ECS Fargate
+B. EC2
+C. S3
+D. EBS
+
+✅ Answer: A
+
+Explanation: AWS Fargate runs containers without provisioning servers.
+
+47. Which AWS service provides data warehousing?
+
+A. DynamoDB
+B. Aurora
+C. Redshift
+D. RDS
+
+✅ Answer: C
+
+Explanation: Amazon Redshift is optimized for analytical workloads.
+
+48. Which AWS service is best for decoupling microservices?
+
+A. SQS
+B. Route 53
+C. IAM
+D. CloudFront
+
+✅ Answer: A
+
+Explanation: SQS enables asynchronous communication between components.
+
+49. Which AWS service stores secrets such as API keys and passwords?
+
+A. Secrets Manager
+B. CloudTrail
+C. EBS
+D. VPC
+
+✅ Answer: A
+
+Explanation: AWS Secrets Manager securely stores and rotates secrets.
+
+50. Which AWS certification is recommended for beginners?
+
+A. DevOps Engineer Professional
+B. Solutions Architect Professional
+C. Cloud Practitioner
+D. Security Specialty
+
+✅ Answer: C
+
+Explanation: AWS Certified Cloud Practitioner covers cloud concepts, AWS services, pricing, and security fundamentals.
+
+
+
+
+
+
+
+
+
+
+Topic: Linux,Docker & Terraform
+
+
+1. Which command displays the current working directory?
+
+A. ls
+B. pwd
+C. cd
+D. whoami
+
+✅ Answer: B. pwd
+
+Explanation: pwd (Print Working Directory) displays the current directory path.
+
+2. Which command lists files and directories?
+
+A. pwd
+B. ls
+C. mkdir
+D. cat
+
+✅ Answer: B
+
+Explanation: ls lists files and folders.
+
+3. Which command creates a directory?
+
+A. touch
+B. mkdir
+C. rm
+D. cat
+
+✅ Answer: B
+
+Explanation: mkdir project creates a folder named project.
+
+4. Which command creates an empty file?
+
+A. touch
+B. ls
+C. pwd
+D. rm
+
+✅ Answer: A
+
+Explanation: touch file.txt creates an empty file.
+
+5. Which command removes a file?
+
+A. cp
+B. rm
+C. mv
+D. cat
+
+✅ Answer: B
+
+Explanation: rm file.txt deletes a file.
+
+6. Which command copies files?
+
+A. cp
+B. mv
+C. pwd
+D. grep
+
+✅ Answer: A
+
+7. Which command moves or renames files?
+
+A. cp
+B. grep
+C. mv
+D. cat
+
+✅ Answer: C
+
+8. Which command displays file contents?
+
+A. pwd
+B. cat
+C. mkdir
+D. rm
+
+✅ Answer: B
+
+9. Which command shows the current logged-in user?
+
+A. whoami
+B. pwd
+C. cat
+D. touch
+
+✅ Answer: A
+
+10. Which command shows Linux kernel information?
+
+A. uname -a
+B. pwd
+C. ls
+D. cat
+
+✅ Answer: A
+
+11. Which command displays running processes?
+
+A. top
+B. ls
+C. pwd
+D. cp
+
+✅ Answer: A
+
+12. Which command changes file permissions?
+
+A. chmod
+B. chown
+C. cat
+D. pwd
+
+✅ Answer: A
+
+13. What does chmod 777 mean?
+
+A. Read only
+B. Full permissions to all
+C. Execute only
+D. No permissions
+
+✅ Answer: B
+
+14. Which command switches users?
+
+A. sudo
+B. su
+C. ls
+D. pwd
+
+✅ Answer: B
+
+15. Which command shows disk usage?
+
+A. df -h
+B. ls
+C. pwd
+D. cat
+
+✅ Answer: A
+
+
+16. Which command updates packages on Ubuntu?
+
+A. yum update
+B. apt update
+C. rpm
+D. wget
+
+✅ Answer: B
+
+17. Which service is commonly used for remote server access?
+
+A. FTP
+B. SSH
+C. HTTP
+D. DNS
+
+✅ Answer: B
+
+Explanation: SSH securely connects to remote Linux servers.
+
+18. Which command connects to a remote server?
+
+A. ssh user@ip
+B. ping
+C. pwd
+D. ls
+
+✅ Answer: A
+
+19. Default SSH port?
+
+A. 22
+B. 80
+C. 443
+D. 3306
+
+✅ Answer: A
+
+20. Which command checks memory usage?
+
+A. free -m
+B. ls
+C. pwd
+D. cat
+
+✅ Answer: A
+
+21. Which command checks CPU-intensive processes?
+
+A. top
+B. cat
+C. mkdir
+D. pwd
+
+✅ Answer: A
+
+22. Which command restarts a service?
+
+A. systemctl restart nginx
+B. mkdir nginx
+C. pwd nginx
+D. cp nginx
+
+✅ Answer: A
+
+23. Which file stores user account information?
+
+A. /etc/passwd
+B. /etc/ssh
+C. /home
+D. /var
+
+✅ Answer: A
+
+24. Which command checks open ports?
+
+A. netstat -tulnp
+B. pwd
+C. cat
+D. mkdir
+
+✅ Answer: A
+
+25. Which command checks connectivity?
+
+A. ping
+B. cat
+C. pwd
+D. cp
+
+✅ Answer: A
+
+26. Which AWS service creates Linux servers?
+
+A. S3
+B. EC2
+C. RDS
+D. Lambda
+
+✅ Answer: B
+
+27. What is an AMI?
+
+A. AWS Machine Image
+B. Amazon Machine Image
+C. Advanced Machine Instance
+D. Application Machine Interface
+
+✅ Answer: B
+
+28. Which AMI is commonly selected for Linux?
+
+A. Ubuntu
+B. Amazon Linux
+C. Red Hat
+D. All of these
+
+✅ Answer: D
+
+29. Which key is required to SSH into EC2?
+
+A. Public Key
+B. Private Key (.pem)
+C. IAM Role
+D. Route 53
+
+✅ Answer: B
+
+30. Which AWS component acts as a firewall?
+
+A. Security Group
+B. S3
+C. IAM
+D. Lambda
+
+✅ Answer: A
+
+31. Which port must be opened for SSH?
+
+A. 443
+B. 80
+C. 22
+D. 8080
+
+✅ Answer: C
+
+32. Which command is used after creating EC2?
+
+A. ssh -i key.pem ec2-user@IP
+B. ls
+C. pwd
+D. mkdir
+
+✅ Answer: A
+
+33. Which command installs Docker on Amazon Linux?
+
+A. sudo yum install docker
+B. docker install
+C. apt docker
+D. rpm docker
+
+✅ Answer: A
+
+34. Which service automatically assigns a public IP?
+
+A. VPC
+B. Subnet
+C. EC2 Networking
+D. Security Group
+
+✅ Answer: C
+
+35. Which storage is attached to EC2?
+
+A. EBS
+B. SNS
+C. SQS
+D. Route53
+
+✅ Answer: A
+
+36. What is Docker?
+
+A. Hypervisor
+B. Containerization Platform
+C. Database
+D. Operating System
+
+✅ Answer: B
+
+37. Which command checks Docker version?
+
+A. docker --version
+B. docker start
+C. docker run
+D. docker build
+
+✅ Answer: A
+
+38. Which file is used to build Docker images?
+
+A. docker.yaml
+B. Dockerfile
+C. image.yml
+D. build.txt
+
+✅ Answer: B
+
+39. Which command builds an image?
+
+A. docker build -t myapp .
+B. docker run
+C. docker ps
+D. docker stop
+
+✅ Answer: A
+
+40. Which command runs a container?
+
+A. docker run
+B. docker ps
+C. docker build
+D. docker images
+
+✅ Answer: A
+
+41. Which command lists running containers?
+
+A. docker ps
+B. docker images
+C. docker build
+D. docker stop
+
+✅ Answer: A
+
+42. Which command lists images?
+
+A. docker images
+B. docker ps
+C. docker run
+D. docker build
+
+✅ Answer: A
+
+43. Which command stops a container?
+
+A. docker stop
+B. docker run
+C. docker images
+D. docker build
+
+✅ Answer: A
+
+44. What does Docker Hub store?
+
+A. Containers
+B. Images
+C. Servers
+D. Networks
+
+✅ Answer: B
+
+45. Why use Docker?
+
+A. Consistent deployment
+B. Portability
+C. Isolation
+D. All of these
+
+✅ Answer: D
+
+46. What is Terraform?
+
+A. Monitoring Tool
+B. IaC Tool
+C. Database
+D. OS
+
+✅ Answer: B
+
+Explanation: Terraform is an Infrastructure as Code tool used to provision cloud resources.
+
+47. Which command initializes Terraform?
+
+A. terraform init
+B. terraform apply
+C. terraform destroy
+D. terraform plan
+
+✅ Answer: A
+
+48. Which command previews changes?
+
+A. terraform plan
+B. terraform init
+C. terraform destroy
+D. terraform login
+
+✅ Answer: A
+
+49. Which command creates infrastructure?
+
+A. terraform apply
+B. terraform init
+C. terraform show
+D. terraform state
+
+✅ Answer: A
+
+50. Which command deletes infrastructure?
+
+A. terraform apply
+B. terraform destroy
+C. terraform init
+D. terraform output
+
+✅ Answer: B
+
+
+
+
+
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+What is Cloud Computing?
+
+OPTIONS:
+A) Storing data only on a local computer
+B) Delivering computing services over the internet
+C) Using only physical servers
+D) Installing software without internet
+
+ANSWER:
+B) Delivering computing services over the internet
+
+EXPLANATION:
+Cloud computing provides services such as servers, storage, databases, networking, and software over the internet.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+Which of the following is a cloud service provider?
+
+OPTIONS:
+A) AWS
+B) Oracle SQL Developer
+C) Notepad
+D) Eclipse
+
+ANSWER:
+A) AWS
+
+EXPLANATION:
+AWS (Amazon Web Services) is one of the world's leading cloud service providers.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+What does IaaS stand for?
+
+OPTIONS:
+A) Internet as a Service
+B) Infrastructure as a Service
+C) Integration as a Service
+D) Information as a Service
+
+ANSWER:
+B) Infrastructure as a Service
+
+EXPLANATION:
+IaaS provides virtualized computing resources such as servers, storage, and networking.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+Which cloud service model provides virtual machines?
+
+OPTIONS:
+A) SaaS
+B) PaaS
+C) IaaS
+D) FaaS
+
+ANSWER:
+C) IaaS
+
+EXPLANATION:
+IaaS offers virtual servers, storage, and networking infrastructure to users.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+What does SaaS stand for?
+
+OPTIONS:
+A) Software as a Service
+B) Storage as a Service
+C) Security as a Service
+D) Server as a Service
+
+ANSWER:
+A) Software as a Service
+
+EXPLANATION:
+SaaS allows users to access software applications through the internet without installation.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+Which of the following is an example of SaaS?
+
+OPTIONS:
+A) Amazon EC2
+B) Google Docs
+C) AWS VPC
+D) Azure Virtual Machine
+
+ANSWER:
+B) Google Docs
+
+EXPLANATION:
+Google Docs is a web-based application delivered through the SaaS model.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+What does PaaS stand for?
+
+OPTIONS:
+A) Platform as a Service
+B) Program as a Service
+C) Process as a Service
+D) Protocol as a Service
+
+ANSWER:
+A) Platform as a Service
+
+EXPLANATION:
+PaaS provides a platform for developing, testing, and deploying applications.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+Which cloud model is accessible to the general public?
+
+OPTIONS:
+A) Private Cloud
+B) Public Cloud
+C) Hybrid Cloud
+D) Community Cloud
+
+ANSWER:
+B) Public Cloud
+
+EXPLANATION:
+Public cloud services are available to anyone over the internet.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+Which deployment model combines public and private clouds?
+
+OPTIONS:
+A) Community Cloud
+B) Public Cloud
+C) Hybrid Cloud
+D) Distributed Cloud
+
+ANSWER:
+C) Hybrid Cloud
+
+EXPLANATION:
+Hybrid cloud combines public and private cloud environments for greater flexibility.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Easy
+
+QUESTION:
+Which characteristic allows cloud resources to scale up or down automatically?
+
+OPTIONS:
+A) Elasticity
+B) Security
+C) Virtualization
+D) Portability
+
+ANSWER:
+A) Elasticity
+
+EXPLANATION:
+Elasticity enables resources to be adjusted dynamically according to demand.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Medium
+
+QUESTION:
+What is virtualization?
+
+OPTIONS:
+A) Creating multiple virtual resources from a physical resource
+B) Encrypting data
+C) Backing up files
+D) Compressing storage
+
+ANSWER:
+A) Creating multiple virtual resources from a physical resource
+
+EXPLANATION:
+Virtualization allows multiple virtual machines to run on a single physical machine.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Medium
+
+QUESTION:
+Which technology is the foundation of cloud computing?
+
+OPTIONS:
+A) Virtualization
+B) Blockchain
+C) FTP
+D) Compiler Design
+
+ANSWER:
+A) Virtualization
+
+EXPLANATION:
+Cloud providers use virtualization to efficiently utilize hardware resources.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Medium
+
+QUESTION:
+What is multi-tenancy in cloud computing?
+
+OPTIONS:
+A) Multiple users sharing cloud resources securely
+B) Multiple operating systems on a computer
+C) Multiple databases in a server
+D) Multiple networks connected together
+
+ANSWER:
+A) Multiple users sharing cloud resources securely
+
+EXPLANATION:
+Multi-tenancy allows different customers to use the same infrastructure while keeping their data isolated.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Medium
+
+QUESTION:
+Which of the following is NOT a benefit of cloud computing?
+
+OPTIONS:
+A) Scalability
+B) High Maintenance Cost
+C) Flexibility
+D) Resource Sharing
+
+ANSWER:
+B) High Maintenance Cost
+
+EXPLANATION:
+Cloud computing reduces infrastructure and maintenance costs.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Medium
+
+QUESTION:
+What does pay-as-you-go mean in cloud computing?
+
+OPTIONS:
+A) Pay only for resources used
+B) Pay a fixed lifetime fee
+C) Pay before using services
+D) No payment required
+
+ANSWER:
+A) Pay only for resources used
+
+EXPLANATION:
+Users are billed based on actual resource consumption.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Medium
+
+QUESTION:
+Which service is primarily used for cloud storage?
+
+OPTIONS:
+A) Database Server
+B) Object Storage
+C) Compiler
+D) Operating System
+
+ANSWER:
+B) Object Storage
+
+EXPLANATION:
+Object storage is commonly used for storing large amounts of unstructured data.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Medium
+
+QUESTION:
+What is a Virtual Machine (VM)?
+
+OPTIONS:
+A) A physical server
+B) A software-based computer running on a host system
+C) A network switch
+D) A cloud database
+
+ANSWER:
+B) A software-based computer running on a host system
+
+EXPLANATION:
+A VM behaves like a physical computer but runs virtually on shared hardware.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Medium
+
+QUESTION:
+Which cloud deployment model is owned and operated by a single organization?
+
+OPTIONS:
+A) Public Cloud
+B) Hybrid Cloud
+C) Private Cloud
+D) Community Cloud
+
+ANSWER:
+C) Private Cloud
+
+EXPLANATION:
+A private cloud is dedicated to a single organization for enhanced control and security.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Hard
+
+QUESTION:
+Which NIST characteristic allows users to provision resources automatically without human interaction?
+
+OPTIONS:
+A) Broad Network Access
+B) Resource Pooling
+C) On-Demand Self-Service
+D) Measured Service
+
+ANSWER:
+C) On-Demand Self-Service
+
+EXPLANATION:
+Users can provision computing resources whenever needed without contacting the service provider.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Hard
+
+QUESTION:
+Which cloud characteristic enables usage monitoring and billing?
+
+OPTIONS:
+A) Resource Pooling
+B) Measured Service
+C) Virtualization
+D) Availability
+
+ANSWER:
+B) Measured Service
+
+EXPLANATION:
+Measured service tracks resource consumption and supports usage-based billing.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Hard
+
+QUESTION:
+What is the main purpose of a hypervisor?
+
+OPTIONS:
+A) Manage virtual machines
+B) Encrypt data
+C) Manage databases
+D) Control networking devices
+
+ANSWER:
+A) Manage virtual machines
+
+EXPLANATION:
+A hypervisor creates, runs, and manages virtual machines on physical hardware.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Hard
+
+QUESTION:
+Which of the following is an example of PaaS?
+
+OPTIONS:
+A) Google App Engine
+B) Amazon EC2
+C) Dropbox
+D) Gmail
+
+ANSWER:
+A) Google App Engine
+
+EXPLANATION:
+Google App Engine provides a platform for application development and deployment.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Hard
+
+QUESTION:
+What is vendor lock-in?
+
+OPTIONS:
+A) Restriction caused by dependence on one cloud provider
+B) Unauthorized access to a cloud system
+C) Network congestion
+D) Data encryption failure
+
+ANSWER:
+A) Restriction caused by dependence on one cloud provider
+
+EXPLANATION:
+Vendor lock-in makes it difficult to move applications or data to another provider.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Hard
+
+QUESTION:
+Which cloud architecture feature improves fault tolerance?
+
+OPTIONS:
+A) Redundancy
+B) Compression
+C) Caching
+D) Parsing
+
+ANSWER:
+A) Redundancy
+
+EXPLANATION:
+Redundant resources ensure service continuity when failures occur.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Hard
+
+QUESTION:
+What is cloud bursting?
+
+OPTIONS:
+A) Migrating to a private cloud permanently
+B) Expanding workloads from a private cloud to a public cloud when demand increases
+C) Deleting cloud resources
+D) Encrypting cloud storage
+
+ANSWER:
+B) Expanding workloads from a private cloud to a public cloud when demand increases
+
+EXPLANATION:
+Cloud bursting helps handle peak loads by temporarily using public cloud resources.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Hard
+
+QUESTION:
+Which cloud computing characteristic ensures services are available through various devices?
+
+OPTIONS:
+A) Broad Network Access
+B) Resource Pooling
+C) Elasticity
+D) Multi-Tenancy
+
+ANSWER:
+A) Broad Network Access
+
+EXPLANATION:
+Cloud services can be accessed via laptops, mobile phones, tablets, and other network-enabled devices.
+
+TOPIC: Cloud Computing
+DIFFICULTY: Hard
+
+QUESTION:
+Which organization defined the widely accepted cloud computing characteristics and service models?
+
+OPTIONS:
+A) IEEE
+B) NIST
+C) ISO
+D) W3C
+
+ANSWER:
+B) NIST
+
+EXPLANATION:
+The National Institute of Standards and Technology (NIST) defined the standard cloud computing model, including its characteristics and service models.
+
+
+
+
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+What does SQL stand for?
+
+OPTIONS:
+A) Structured Query Language
+B) Simple Query Language
+C) Standard Query Logic
+D) System Query Language
+
+ANSWER:
+A) Structured Query Language
+
+EXPLANATION:
+SQL is the standard language used to communicate with relational databases.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which SQL statement is used to retrieve data from a database?
+
+OPTIONS:
+A) GET
+B) SELECT
+C) FETCH
+D) RETRIEVE
+
+ANSWER:
+B) SELECT
+
+EXPLANATION:
+The SELECT statement is used to fetch data from one or more tables.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which clause is used to filter records in SQL?
+
+OPTIONS:
+A) ORDER BY
+B) GROUP BY
+C) WHERE
+D) HAVING
+
+ANSWER:
+C) WHERE
+
+EXPLANATION:
+The WHERE clause filters rows based on specified conditions.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which command is used to add new records to a table?
+
+OPTIONS:
+A) INSERT INTO
+B) ADD RECORD
+C) UPDATE
+D) CREATE
+
+ANSWER:
+A) INSERT INTO
+
+EXPLANATION:
+INSERT INTO adds new rows of data to a table.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which command is used to modify existing records?
+
+OPTIONS:
+A) CHANGE
+B) MODIFY
+C) UPDATE
+D) ALTER
+
+ANSWER:
+C) UPDATE
+
+EXPLANATION:
+UPDATE changes existing values in one or more records.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which command is used to remove records from a table?
+
+OPTIONS:
+A) REMOVE
+B) DELETE
+C) DROP
+D) CLEAR
+
+ANSWER:
+B) DELETE
+
+EXPLANATION:
+DELETE removes rows from a table while keeping the table structure intact.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which SQL command creates a new table?
+
+OPTIONS:
+A) NEW TABLE
+B) ADD TABLE
+C) CREATE TABLE
+D) MAKE TABLE
+
+ANSWER:
+C) CREATE TABLE
+
+EXPLANATION:
+CREATE TABLE is used to define and create a new table structure.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which keyword sorts query results?
+
+OPTIONS:
+A) SORT BY
+B) GROUP BY
+C) ORDER BY
+D) ARRANGE BY
+
+ANSWER:
+C) ORDER BY
+
+EXPLANATION:
+ORDER BY sorts data in ascending or descending order.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which operator is used to match any sequence of characters?
+
+OPTIONS:
+A) _
+B) %
+C) *
+D) #
+
+ANSWER:
+B) %
+
+EXPLANATION:
+The % wildcard in the LIKE operator represents zero or more characters.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which function returns the total number of rows?
+
+OPTIONS:
+A) TOTAL()
+B) SUM()
+C) COUNT()
+D) NUMBER()
+
+ANSWER:
+C) COUNT()
+
+EXPLANATION:
+COUNT() returns the number of rows matching a condition.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+What is a Primary Key?
+
+OPTIONS:
+A) A key used for sorting
+B) A column that uniquely identifies each row
+C) A duplicate column
+D) A foreign reference
+
+ANSWER:
+B) A column that uniquely identifies each row
+
+EXPLANATION:
+A Primary Key must contain unique values and cannot contain NULL values.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+What is a Foreign Key?
+
+OPTIONS:
+A) A unique identifier in the same table
+B) A key that links two tables
+C) A backup key
+D) A hidden key
+
+ANSWER:
+B) A key that links two tables
+
+EXPLANATION:
+A Foreign Key establishes a relationship between tables.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which JOIN returns matching records from both tables?
+
+OPTIONS:
+A) LEFT JOIN
+B) RIGHT JOIN
+C) INNER JOIN
+D) FULL JOIN
+
+ANSWER:
+C) INNER JOIN
+
+EXPLANATION:
+INNER JOIN returns only rows that have matching values in both tables.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which JOIN returns all rows from the left table and matching rows from the right table?
+
+OPTIONS:
+A) LEFT JOIN
+B) RIGHT JOIN
+C) INNER JOIN
+D) CROSS JOIN
+
+ANSWER:
+A) LEFT JOIN
+
+EXPLANATION:
+LEFT JOIN returns all records from the left table regardless of matches.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+What is the purpose of GROUP BY?
+
+OPTIONS:
+A) Sort records
+B) Group rows with similar values
+C) Delete duplicates
+D) Join tables
+
+ANSWER:
+B) Group rows with similar values
+
+EXPLANATION:
+GROUP BY is used with aggregate functions such as COUNT(), SUM(), and AVG().
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which clause filters grouped data?
+
+OPTIONS:
+A) WHERE
+B) ORDER BY
+C) HAVING
+D) LIMIT
+
+ANSWER:
+C) HAVING
+
+EXPLANATION:
+HAVING filters groups after the GROUP BY operation.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which function returns the highest value in a column?
+
+OPTIONS:
+A) MAX()
+B) TOP()
+C) HIGH()
+D) LARGE()
+
+ANSWER:
+A) MAX()
+
+EXPLANATION:
+MAX() returns the largest value from a column.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which function calculates the average value?
+
+OPTIONS:
+A) MEAN()
+B) AVG()
+C) AVERAGE()
+D) CALCAVG()
+
+ANSWER:
+B) AVG()
+
+EXPLANATION:
+AVG() computes the arithmetic mean of numeric values.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+What is normalization?
+
+OPTIONS:
+A) Sorting records
+B) Organizing data to reduce redundancy
+C) Creating indexes
+D) Deleting duplicate rows
+
+ANSWER:
+B) Organizing data to reduce redundancy
+
+EXPLANATION:
+Normalization improves database design and minimizes data duplication.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which SQL statement permanently removes a table and its data?
+
+OPTIONS:
+A) DELETE
+B) REMOVE
+C) DROP TABLE
+D) TRUNCATE
+
+ANSWER:
+C) DROP TABLE
+
+EXPLANATION:
+DROP TABLE deletes the table structure and all data permanently.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is the difference between DELETE and TRUNCATE?
+
+OPTIONS:
+A) No difference
+B) DELETE removes selected rows, TRUNCATE removes all rows quickly
+C) TRUNCATE removes selected rows only
+D) DELETE removes table structure
+
+ANSWER:
+B) DELETE removes selected rows, TRUNCATE removes all rows quickly
+
+EXPLANATION:
+DELETE can use a WHERE clause, while TRUNCATE removes all rows and is generally faster.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+Which JOIN returns all rows from both tables, including unmatched rows?
+
+OPTIONS:
+A) INNER JOIN
+B) LEFT JOIN
+C) RIGHT JOIN
+D) FULL OUTER JOIN
+
+ANSWER:
+D) FULL OUTER JOIN
+
+EXPLANATION:
+FULL OUTER JOIN combines matching and non-matching rows from both tables.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is an Index in SQL?
+
+OPTIONS:
+A) A backup table
+B) A structure that improves query performance
+C) A duplicate table
+D) A view
+
+ANSWER:
+B) A structure that improves query performance
+
+EXPLANATION:
+Indexes speed up data retrieval operations but may slightly slow inserts and updates.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is a View in SQL?
+
+OPTIONS:
+A) A physical table
+B) A virtual table based on a query
+C) A backup file
+D) An index
+
+ANSWER:
+B) A virtual table based on a query
+
+EXPLANATION:
+A View stores a query and presents data as a virtual table.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+Which constraint prevents NULL values?
+
+OPTIONS:
+A) UNIQUE
+B) CHECK
+C) NOT NULL
+D) DEFAULT
+
+ANSWER:
+C) NOT NULL
+
+EXPLANATION:
+NOT NULL ensures a column always contains a value.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is a Subquery?
+
+OPTIONS:
+A) A query inside another query
+B) A duplicate query
+C) A temporary table
+D) A stored procedure
+
+ANSWER:
+A) A query inside another query
+
+EXPLANATION:
+A subquery is nested within another SQL statement and provides intermediate results.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+Which ACID property ensures that a transaction is completed entirely or not at all?
+
+OPTIONS:
+A) Consistency
+B) Isolation
+C) Atomicity
+D) Durability
+
+ANSWER:
+C) Atomicity
+
+EXPLANATION:
+Atomicity guarantees that all operations in a transaction succeed together or fail together.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+Which constraint ensures all values in a column are unique?
+
+OPTIONS:
+A) PRIMARY KEY
+B) FOREIGN KEY
+C) UNIQUE
+D) CHECK
+
+ANSWER:
+C) UNIQUE
+
+EXPLANATION:
+The UNIQUE constraint prevents duplicate values while allowing NULLs (implementation dependent).
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is a Stored Procedure?
+
+OPTIONS:
+A) A saved collection of SQL statements that can be executed repeatedly
+B) A database backup
+C) A table relationship
+D) A database index
+
+ANSWER:
+A) A saved collection of SQL statements that can be executed repeatedly
+
+EXPLANATION:
+Stored procedures improve code reusability, security, and performance by storing SQL logic in the database.
+
+
+
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+What does SQL stand for?
+
+OPTIONS:
+A) Structured Query Language
+B) Simple Query Language
+C) Standard Query Logic
+D) System Query Language
+
+ANSWER:
+A) Structured Query Language
+
+EXPLANATION:
+SQL is the standard language used to communicate with relational databases.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which SQL statement is used to retrieve data from a database?
+
+OPTIONS:
+A) GET
+B) SELECT
+C) FETCH
+D) RETRIEVE
+
+ANSWER:
+B) SELECT
+
+EXPLANATION:
+The SELECT statement is used to fetch data from one or more tables.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which clause is used to filter records in SQL?
+
+OPTIONS:
+A) ORDER BY
+B) GROUP BY
+C) WHERE
+D) HAVING
+
+ANSWER:
+C) WHERE
+
+EXPLANATION:
+The WHERE clause filters rows based on specified conditions.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which command is used to add new records to a table?
+
+OPTIONS:
+A) INSERT INTO
+B) ADD RECORD
+C) UPDATE
+D) CREATE
+
+ANSWER:
+A) INSERT INTO
+
+EXPLANATION:
+INSERT INTO adds new rows of data to a table.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which command is used to modify existing records?
+
+OPTIONS:
+A) CHANGE
+B) MODIFY
+C) UPDATE
+D) ALTER
+
+ANSWER:
+C) UPDATE
+
+EXPLANATION:
+UPDATE changes existing values in one or more records.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which command is used to remove records from a table?
+
+OPTIONS:
+A) REMOVE
+B) DELETE
+C) DROP
+D) CLEAR
+
+ANSWER:
+B) DELETE
+
+EXPLANATION:
+DELETE removes rows from a table while keeping the table structure intact.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which SQL command creates a new table?
+
+OPTIONS:
+A) NEW TABLE
+B) ADD TABLE
+C) CREATE TABLE
+D) MAKE TABLE
+
+ANSWER:
+C) CREATE TABLE
+
+EXPLANATION:
+CREATE TABLE is used to define and create a new table structure.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which keyword sorts query results?
+
+OPTIONS:
+A) SORT BY
+B) GROUP BY
+C) ORDER BY
+D) ARRANGE BY
+
+ANSWER:
+C) ORDER BY
+
+EXPLANATION:
+ORDER BY sorts data in ascending or descending order.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which operator is used to match any sequence of characters?
+
+OPTIONS:
+A) _
+B) %
+C) *
+D) #
+
+ANSWER:
+B) %
+
+EXPLANATION:
+The % wildcard in the LIKE operator represents zero or more characters.
+
+TOPIC: SQL
+DIFFICULTY: Easy
+
+QUESTION:
+Which function returns the total number of rows?
+
+OPTIONS:
+A) TOTAL()
+B) SUM()
+C) COUNT()
+D) NUMBER()
+
+ANSWER:
+C) COUNT()
+
+EXPLANATION:
+COUNT() returns the number of rows matching a condition.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+What is a Primary Key?
+
+OPTIONS:
+A) A key used for sorting
+B) A column that uniquely identifies each row
+C) A duplicate column
+D) A foreign reference
+
+ANSWER:
+B) A column that uniquely identifies each row
+
+EXPLANATION:
+A Primary Key must contain unique values and cannot contain NULL values.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+What is a Foreign Key?
+
+OPTIONS:
+A) A unique identifier in the same table
+B) A key that links two tables
+C) A backup key
+D) A hidden key
+
+ANSWER:
+B) A key that links two tables
+
+EXPLANATION:
+A Foreign Key establishes a relationship between tables.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which JOIN returns matching records from both tables?
+
+OPTIONS:
+A) LEFT JOIN
+B) RIGHT JOIN
+C) INNER JOIN
+D) FULL JOIN
+
+ANSWER:
+C) INNER JOIN
+
+EXPLANATION:
+INNER JOIN returns only rows that have matching values in both tables.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which JOIN returns all rows from the left table and matching rows from the right table?
+
+OPTIONS:
+A) LEFT JOIN
+B) RIGHT JOIN
+C) INNER JOIN
+D) CROSS JOIN
+
+ANSWER:
+A) LEFT JOIN
+
+EXPLANATION:
+LEFT JOIN returns all records from the left table regardless of matches.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+What is the purpose of GROUP BY?
+
+OPTIONS:
+A) Sort records
+B) Group rows with similar values
+C) Delete duplicates
+D) Join tables
+
+ANSWER:
+B) Group rows with similar values
+
+EXPLANATION:
+GROUP BY is used with aggregate functions such as COUNT(), SUM(), and AVG().
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which clause filters grouped data?
+
+OPTIONS:
+A) WHERE
+B) ORDER BY
+C) HAVING
+D) LIMIT
+
+ANSWER:
+C) HAVING
+
+EXPLANATION:
+HAVING filters groups after the GROUP BY operation.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which function returns the highest value in a column?
+
+OPTIONS:
+A) MAX()
+B) TOP()
+C) HIGH()
+D) LARGE()
+
+ANSWER:
+A) MAX()
+
+EXPLANATION:
+MAX() returns the largest value from a column.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which function calculates the average value?
+
+OPTIONS:
+A) MEAN()
+B) AVG()
+C) AVERAGE()
+D) CALCAVG()
+
+ANSWER:
+B) AVG()
+
+EXPLANATION:
+AVG() computes the arithmetic mean of numeric values.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+What is normalization?
+
+OPTIONS:
+A) Sorting records
+B) Organizing data to reduce redundancy
+C) Creating indexes
+D) Deleting duplicate rows
+
+ANSWER:
+B) Organizing data to reduce redundancy
+
+EXPLANATION:
+Normalization improves database design and minimizes data duplication.
+
+TOPIC: SQL
+DIFFICULTY: Medium
+
+QUESTION:
+Which SQL statement permanently removes a table and its data?
+
+OPTIONS:
+A) DELETE
+B) REMOVE
+C) DROP TABLE
+D) TRUNCATE
+
+ANSWER:
+C) DROP TABLE
+
+EXPLANATION:
+DROP TABLE deletes the table structure and all data permanently.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is the difference between DELETE and TRUNCATE?
+
+OPTIONS:
+A) No difference
+B) DELETE removes selected rows, TRUNCATE removes all rows quickly
+C) TRUNCATE removes selected rows only
+D) DELETE removes table structure
+
+ANSWER:
+B) DELETE removes selected rows, TRUNCATE removes all rows quickly
+
+EXPLANATION:
+DELETE can use a WHERE clause, while TRUNCATE removes all rows and is generally faster.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+Which JOIN returns all rows from both tables, including unmatched rows?
+
+OPTIONS:
+A) INNER JOIN
+B) LEFT JOIN
+C) RIGHT JOIN
+D) FULL OUTER JOIN
+
+ANSWER:
+D) FULL OUTER JOIN
+
+EXPLANATION:
+FULL OUTER JOIN combines matching and non-matching rows from both tables.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is an Index in SQL?
+
+OPTIONS:
+A) A backup table
+B) A structure that improves query performance
+C) A duplicate table
+D) A view
+
+ANSWER:
+B) A structure that improves query performance
+
+EXPLANATION:
+Indexes speed up data retrieval operations but may slightly slow inserts and updates.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is a View in SQL?
+
+OPTIONS:
+A) A physical table
+B) A virtual table based on a query
+C) A backup file
+D) An index
+
+ANSWER:
+B) A virtual table based on a query
+
+EXPLANATION:
+A View stores a query and presents data as a virtual table.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+Which constraint prevents NULL values?
+
+OPTIONS:
+A) UNIQUE
+B) CHECK
+C) NOT NULL
+D) DEFAULT
+
+ANSWER:
+C) NOT NULL
+
+EXPLANATION:
+NOT NULL ensures a column always contains a value.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is a Subquery?
+
+OPTIONS:
+A) A query inside another query
+B) A duplicate query
+C) A temporary table
+D) A stored procedure
+
+ANSWER:
+A) A query inside another query
+
+EXPLANATION:
+A subquery is nested within another SQL statement and provides intermediate results.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+Which ACID property ensures that a transaction is completed entirely or not at all?
+
+OPTIONS:
+A) Consistency
+B) Isolation
+C) Atomicity
+D) Durability
+
+ANSWER:
+C) Atomicity
+
+EXPLANATION:
+Atomicity guarantees that all operations in a transaction succeed together or fail together.
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+Which constraint ensures all values in a column are unique?
+
+OPTIONS:
+A) PRIMARY KEY
+B) FOREIGN KEY
+C) UNIQUE
+D) CHECK
+
+ANSWER:
+C) UNIQUE
+
+EXPLANATION:
+The UNIQUE constraint prevents duplicate values while allowing NULLs (implementation dependent).
+
+TOPIC: SQL
+DIFFICULTY: Hard
+
+QUESTION:
+What is a Stored Procedure?
+
+OPTIONS:
+A) A saved collection of SQL statements that can be executed repeatedly
+B) A database backup
+C) A table relationship
+D) A database index
+
+ANSWER:
+A) A saved collection of SQL statements that can be executed repeatedly
+
+EXPLANATION:
+Stored procedures improve code reusability, security, and performance by storing SQL logic in the database.
+
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 1:
+
+What is Terraform?
+
+OPTIONS:
+
+A) Database Management System
+B) Infrastructure as Code (IaC) Tool
+C) Operating System
+D) Programming Language
+
+ANSWER:
+
+B) Infrastructure as Code (IaC) Tool
+
+EXPLANATION:
+
+Terraform is an Infrastructure as Code tool used to provision and manage cloud resources through configuration files.
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 2:
+
+Who developed Terraform?
+
+OPTIONS:
+
+A) Microsoft
+B) Google
+C) HashiCorp
+D) Amazon
+
+ANSWER:
+
+C) HashiCorp
+
+EXPLANATION:
+
+Terraform is an open-source Infrastructure as Code tool developed by HashiCorp.
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 3:
+
+Which language is used to write Terraform configurations?
+
+OPTIONS:
+
+A) Python
+B) YAML
+C) HCL (HashiCorp Configuration Language)
+D) Java
+
+ANSWER:
+
+C) HCL (HashiCorp Configuration Language)
+
+EXPLANATION:
+
+Terraform configurations are primarily written using HCL.
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 4:
+
+Which file extension is used for Terraform configuration files?
+
+OPTIONS:
+
+A) .yaml
+B) .json
+C) .tf
+D) .config
+
+ANSWER:
+
+C) .tf
+
+EXPLANATION:
+
+Terraform configuration files use the .tf extension.
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 5:
+
+Which command initializes a Terraform project?
+
+OPTIONS:
+
+A) terraform start
+B) terraform init
+C) terraform create
+D) terraform setup
+
+ANSWER:
+
+B) terraform init
+
+EXPLANATION:
+
+terraform init initializes the working directory and downloads required providers.
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 6:
+
+Which command validates Terraform configuration files?
+
+OPTIONS:
+
+A) terraform verify
+B) terraform check
+C) terraform validate
+D) terraform test
+
+ANSWER:
+
+C) terraform validate
+
+EXPLANATION:
+
+terraform validate checks configuration syntax and consistency.
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 7:
+
+Which command shows the execution plan?
+
+OPTIONS:
+
+A) terraform execute
+B) terraform preview
+C) terraform plan
+D) terraform deploy
+
+ANSWER:
+
+C) terraform plan
+
+EXPLANATION:
+
+terraform plan displays changes Terraform will make before applying them.
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 8:
+
+Which command creates infrastructure?
+
+OPTIONS:
+
+A) terraform build
+B) terraform deploy
+C) terraform apply
+D) terraform create
+
+ANSWER:
+
+C) terraform apply
+
+EXPLANATION:
+
+terraform apply executes the planned changes and creates resources.
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 9:
+
+Which command removes Terraform-managed infrastructure?
+
+OPTIONS:
+
+A) terraform delete
+B) terraform destroy
+C) terraform remove
+D) terraform terminate
+
+ANSWER:
+
+B) terraform destroy
+
+EXPLANATION:
+
+terraform destroy deletes all resources managed by Terraform.
+
+TOPIC: Terraform
+DIFFICULTY: Easy
+QUESTION 10:
+
+What is a Provider in Terraform?
+
+OPTIONS:
+
+A) Database
+B) Plugin for interacting with APIs and cloud platforms
+C) Storage Service
+D) Programming Library
+
+ANSWER:
+
+B) Plugin for interacting with APIs and cloud platforms
+
+EXPLANATION:
+
+Providers allow Terraform to interact with AWS, Azure, GCP, and other services.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 11:
+
+Which provider is used to manage AWS resources?
+
+OPTIONS:
+
+A) aws
+B) amazon_cloud
+C) ec2
+D) amazon_provider
+
+ANSWER:
+
+A) aws
+
+EXPLANATION:
+
+The AWS provider enables Terraform to create and manage AWS resources.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 12:
+
+What is Terraform State?
+
+OPTIONS:
+
+A) Backup File
+B) Configuration File
+C) File that tracks infrastructure resources
+D) Log File
+
+ANSWER:
+
+C) File that tracks infrastructure resources
+
+EXPLANATION:
+
+Terraform state keeps track of resource mappings and current infrastructure status.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 13:
+
+Which file stores Terraform state by default?
+
+OPTIONS:
+
+A) state.tf
+B) terraform.state
+C) terraform.tfstate
+D) state.json
+
+ANSWER:
+
+C) terraform.tfstate
+
+EXPLANATION:
+
+Terraform stores resource state information in terraform.tfstate.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 14:
+
+What is a Resource in Terraform?
+
+OPTIONS:
+
+A) Cloud object managed by Terraform
+B) Variable
+C) Module
+D) Provider
+
+ANSWER:
+
+A) Cloud object managed by Terraform
+
+EXPLANATION:
+
+Resources represent infrastructure components such as EC2 instances, VPCs, or databases.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 15:
+
+Which block defines a resource?
+
+OPTIONS:
+
+A) provider {}
+B) variable {}
+C) resource {}
+D) output {}
+
+ANSWER:
+
+C) resource {}
+
+EXPLANATION:
+
+The resource block is used to define infrastructure components.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 16:
+
+What is the purpose of variables in Terraform?
+
+OPTIONS:
+
+A) Store reusable values
+B) Create resources
+C) Manage providers
+D) Store logs
+
+ANSWER:
+
+A) Store reusable values
+
+EXPLANATION:
+
+Variables improve flexibility and reusability of configurations.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 17:
+
+Which block displays information after deployment?
+
+OPTIONS:
+
+A) variable
+B) output
+C) provider
+D) state
+
+ANSWER:
+
+B) output
+
+EXPLANATION:
+
+Output values display useful information after Terraform execution.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 18:
+
+What is a Module in Terraform?
+
+OPTIONS:
+
+A) Group of Terraform resources and configurations
+B) Cloud Service
+C) Database Object
+D) State File
+
+ANSWER:
+
+A) Group of Terraform resources and configurations
+
+EXPLANATION:
+
+Modules allow reusable and organized Terraform code.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 19:
+
+Which command formats Terraform files?
+
+OPTIONS:
+
+A) terraform style
+B) terraform format
+C) terraform fmt
+D) terraform clean
+
+ANSWER:
+
+C) terraform fmt
+
+EXPLANATION:
+
+terraform fmt automatically formats Terraform configuration files.
+
+TOPIC: Terraform
+DIFFICULTY: Medium
+QUESTION 20:
+
+What is the purpose of terraform refresh?
+
+OPTIONS:
+
+A) Reinstall Terraform
+B) Update state with actual infrastructure information
+C) Delete state file
+D) Create resources
+
+ANSWER:
+
+B) Update state with actual infrastructure information
+
+EXPLANATION:
+
+Refresh synchronizes Terraform state with real-world infrastructure.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 21:
+
+What is Remote State in Terraform?
+
+OPTIONS:
+
+A) State stored on another computer
+B) State stored in shared backend such as S3
+C) Local State File
+D) Backup File
+
+ANSWER:
+
+B) State stored in shared backend such as S3
+
+EXPLANATION:
+
+Remote state enables team collaboration and centralized state management.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 22:
+
+Which AWS service is commonly used for Terraform Remote State storage?
+
+OPTIONS:
+
+A) EC2
+B) RDS
+C) S3
+D) Lambda
+
+ANSWER:
+
+C) S3
+
+EXPLANATION:
+
+Amazon S3 is commonly used to store Terraform state files securely.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 23:
+
+Which AWS service is commonly used for Terraform state locking?
+
+OPTIONS:
+
+A) Lambda
+B) DynamoDB
+C) Route 53
+D) CloudFront
+
+ANSWER:
+
+B) DynamoDB
+
+EXPLANATION:
+
+DynamoDB prevents concurrent state modifications through state locking.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 24:
+
+What is the purpose of terraform import?
+
+OPTIONS:
+
+A) Import Terraform Module
+B) Bring existing infrastructure under Terraform management
+C) Import Variables
+D) Import State File
+
+ANSWER:
+
+B) Bring existing infrastructure under Terraform management
+
+EXPLANATION:
+
+terraform import allows Terraform to manage resources created outside Terraform.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 25:
+
+Which meta-argument creates multiple similar resources?
+
+OPTIONS:
+
+A) count
+B) repeat
+C) duplicate
+D) loop
+
+ANSWER:
+
+A) count
+
+EXPLANATION:
+
+The count meta-argument creates multiple instances of a resource.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 26:
+
+Which meta-argument creates resources based on a collection?
+
+OPTIONS:
+
+A) loop_each
+B) foreach
+C) for_each
+D) iterate
+
+ANSWER:
+
+C) for_each
+
+EXPLANATION:
+
+for_each creates resources using maps or sets of values.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 27:
+
+What is Infrastructure as Code (IaC)?
+
+OPTIONS:
+
+A) Managing infrastructure through configuration files
+B) Writing application code only
+C) Creating databases manually
+D) Monitoring servers
+
+ANSWER:
+
+A) Managing infrastructure through configuration files
+
+EXPLANATION:
+
+IaC automates infrastructure provisioning using code.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 28:
+
+What is the purpose of the depends_on argument?
+
+OPTIONS:
+
+A) Creates Variables
+B) Specifies Resource Dependencies
+C) Deletes Resources
+D) Creates Modules
+
+ANSWER:
+
+B) Specifies Resource Dependencies
+
+EXPLANATION:
+
+depends_on ensures resources are created in the required order.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 29:
+
+Which command displays current Terraform state resources?
+
+OPTIONS:
+
+A) terraform state list
+B) terraform resource list
+C) terraform show state
+D) terraform resources
+
+ANSWER:
+
+A) terraform state list
+
+EXPLANATION:
+
+terraform state list shows resources tracked in the state file.
+
+TOPIC: Terraform
+DIFFICULTY: Hard
+QUESTION 30:
+
+What is the recommended workflow before creating infrastructure?
+
+OPTIONS:
+
+A) terraform destroy → terraform apply
+B) terraform init → terraform plan → terraform apply
+C) terraform apply → terraform plan
+D) terraform refresh → terraform destroy
+
+ANSWER:
+
+B) terraform init → terraform plan → terraform apply
+
+EXPLANATION:
+
+The standard Terraform workflow is initialization, planning, and then applying changes.
+

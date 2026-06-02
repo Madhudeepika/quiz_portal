@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+<title>Online Assessment Portal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+.container{
+    max-width:1000px;
+    margin:30px auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.logo img{
+    width:250px;
+}
+
+.title{
+    text-align:center;
+    color:#0F4C81;
+    margin-bottom:30px;
+}
+
+.header-row{
+    display:flex;
+    justify-content:flex-end;
+    margin-bottom:20px;
+}
+
+.submit-btn{
+    background:#16a34a;
+}
+
+.candidate-info{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-bottom:20px;
+    font-size:16px;
+}
+
+.question-counter{
+    text-align:center;
+    font-size:20px;
+    font-weight:bold;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.question-box{
+    background:#f8fafc;
+    padding:25px;
+    border-radius:15px;
+}
+
+.question{
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.option{
+    display:block;
+    width:100%;
+    padding:15px;
+    margin-bottom:12px;
+    border:1px solid #dbeafe;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.option:hover{
+    background:#eff6ff;
+}
+
+.option input{
+    margin-right:10px;
+}
+
+.nav-buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-top:30px;
+}
+
+.action-buttons{
+    display:flex;
+    justify-content:flex-end;
+    margin-top:30px;
+}
+
+
+button{
+    border:none;
+    padding:12px 28px;
+    border-radius:10px;
+    color:white;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+}
+
+.prev-btn{
+    background:#64748b;
+}
+
+.next-btn{
+    background:#2563eb;
+}
+
+.end-btn{
+    background:#dc2626;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+button:disabled{
+    opacity:0.5;
+    cursor:not-allowed;
+}
+
+
+
+
+
+
+
+
+
+
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <img src="{{ url_for('static', filename='images/sss_logo.png') }}">
+    </div>
+
+    <div class="title">
+        <h1>Online Assessment Portal</h1>
+    </div>
+
+    <div class="header-row">
+
+        <form action="/submit-test" method="POST">
+
+            <input
+                type="hidden"
+                name="answer"
+                value="{{ selected_answer if selected_answer else '' }}">
+
+            <button
+                type="submit"
+                class="submit-btn">
+
+                Submit Test
+
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="candidate-info">
+
+        <div>
+            <b>Candidate:</b>
+            {{ username }}
+        </div>
+
+        <div>
+            <b>Topic:</b>
+            {{ topic }}
+        </div>
+
+    </div>
+
+    <div class="question-counter">
+
+        Question {{ question_no }} of {{ total_questions }}
+
+    </div>
+
+    <form method="POST">
+
+        <div class="question-box">
+
+            <div class="question">
+
+                {{ question.question }}
+
+            </div>
+
+            {% for option in question.options %}
+
+            <label class="option">
+
+                <input
+                    type="radio"
+                    name="answer"
+                    value="{{ option }}"
+                    {% if selected_answer == option %}checked{% endif %}>
+
+                {{ option }}
+
+            </label>
+
+            {% endfor %}
+
+        </div>
+
+        <div class="nav-buttons">
+
+            <button
+                type="submit"
+                formaction="/previous-question"
+                class="prev-btn"
+                {% if is_first %}disabled{% endif %}>
+
+                ⬅ Previous
+
+            </button>
+
+            <button
+                type="submit"
+                formaction="/next-question"
+                class="next-btn"
+                {% if is_last %}disabled{% endif %}>
+
+                Next ➡
+
+            </button>
+
+        </div>
+
+    </form>
+
+    <div class="action-buttons">
+
+        <a href="/end-test">
+
+            <button
+                type="button"
+                class="end-btn">
+
+                End Test
+
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

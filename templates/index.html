@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Online Assessment Portal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+
+    background-image:url("/static/images/quiz-bg.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    width:100%;
+    min-height:100vh;
+
+    background:rgba(255,255,255,0.85);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+
+    width:550px;
+    max-width:92%;
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0px 10px 35px rgba(0,0,0,0.15);
+}
+
+.company-logo{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.company-logo img{
+    width:320px;
+    max-width:100%;
+}
+
+.heading{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.heading h1{
+    color:#0F4C81;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.heading p{
+    color:#64748b;
+    line-height:1.6;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#334155;
+}
+
+input,
+select{
+    width:100%;
+    padding:14px;
+
+    border:1px solid #dbeafe;
+
+    border-radius:10px;
+
+    font-size:15px;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border:2px solid #0F4C81;
+}
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#FF6B00;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+    background:#e65f00;
+    transform:translateY(-2px);
+}
+
+.footer{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#64748b;
+
+    font-size:13px;
+}
+
+.motivation{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#0F4C81;
+
+    font-weight:600;
+
+    font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="container">
+
+    <div class="company-logo">
+
+        <img src="{{ url_for('static', filename='images/sss_logo.png') }}">
+
+    </div>
+
+    <div class="heading">
+
+        <h1>Online Assessment Portal</h1>
+
+        <p>
+            Evaluate your knowledge through interactive
+            topic-based assessments and track your performance.
+        </p>
+
+    </div>
+
+    <form action="/start-quiz" method="POST">
+
+        <div class="form-group">
+
+            <label>Candidate Name</label>
+
+            <input
+                type="text"
+                name="username"
+                placeholder="Enter your name"
+                required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Select Topic</label>
+
+            <select name="topic" required>
+
+                <option value="">Choose Topic</option>
+
+                <option>AWS</option>
+                <option>Cloud Computing</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Number of Questions</label>
+
+            <select name="questions">
+
+                <option>20</option>
+                <option selected>20</option>
+
+            </select>
+
+        </div>
+
+        <button type="submit">
+
+            Start Assessment
+
+        </button>
+
+    </form>
+
+    <div class="motivation">
+
+        Confidence • Knowledge • Growth • Success • Achievement
+
+    </div>
+
+    <div class="footer">
+
+        © 2026 Srinivasan Software Solutions Pvt. Ltd.
+
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>

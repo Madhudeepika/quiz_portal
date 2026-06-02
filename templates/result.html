@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Assessment Result</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+.container{
+    max-width:900px;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.logo img{
+    width:250px;
+    margin-bottom:20px;
+}
+
+h1{
+    color:#0F4C81;
+    margin-bottom:15px;
+}
+
+.score-card{
+    background:#ecfdf5;
+    border:2px solid #16a34a;
+    padding:25px;
+    border-radius:15px;
+    margin:30px 0;
+}
+
+.score{
+    font-size:48px;
+    font-weight:bold;
+    color:#16a34a;
+}
+
+.message{
+    font-size:18px;
+    color:#475569;
+    margin-top:15px;
+}
+
+.summary{
+    margin-top:25px;
+    text-align:left;
+    background:#f8fafc;
+    padding:20px;
+    border-radius:12px;
+}
+
+.summary p{
+    margin:10px 0;
+    font-size:16px;
+}
+
+.thank-you{
+    margin-top:30px;
+    padding:20px;
+    background:#eff6ff;
+    border-radius:12px;
+    color:#1e40af;
+    font-size:18px;
+    font-weight:600;
+}
+
+.home-btn{
+    margin-top:30px;
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:12px 30px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+.home-btn:hover{
+    background:#1d4ed8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <img src="{{ url_for('static', filename='images/sss_logo.png') }}">
+    </div>
+
+    <h1>Assessment Completed Successfully</h1>
+
+    <div class="score-card">
+
+        <p>Your Score</p>
+
+        <div class="score">
+            {{ score }}/{{ total }}
+        </div>
+
+        <div class="message">
+            Thank you for completing the assessment.
+        </div>
+
+    </div>
+
+    <div class="summary">
+
+    <p><strong>Candidate Name:</strong> {{ username }}</p>
+
+    <p><strong>Topic:</strong> {{ topic }}</p>
+
+    <p><strong>Total Questions:</strong> {{ total }}</p>
+
+    <p><strong>Answered Questions:</strong> {{ answered }}</p>
+
+    <p><strong>Unanswered Questions:</strong> {{ unanswered }}</p>
+
+    <p><strong>Correct Answers:</strong> {{ score }}</p>
+
+    <p><strong>Incorrect Answers:</strong> {{ total - score }}</p>
+
+</div>
+
+    <div class="thank-you">
+
+        Thank you for participating in the Online Assessment Portal.
+
+        <br><br>
+
+        We appreciate your time and effort. Keep learning, keep growing, and continue striving for excellence.
+
+    </div>
+
+    <a href="/" class="home-btn">
+        Return to Home
+    </a>
+
+</div>
+
+</body>
+</html>
